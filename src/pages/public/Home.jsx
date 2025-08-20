@@ -23,7 +23,7 @@ const PublicHome = () => {
       <Categories />
       <About />
       <KidneyHealthEducation/>
-      <CenterOfExcellence />
+      {/* <CenterOfExcellence /> */}
       <WhatsNew />
       <CTAHome />
       <Blogs />

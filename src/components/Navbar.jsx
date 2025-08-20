@@ -109,7 +109,7 @@ const Navbar = () => {
       >
         {/* Logo */}
         <Link to="/" style={{ display: 'inline-block' }}>
-          <img src={logo} alt="Logo" style={{ height: '70px', borderRadius: '50%' }} />
+          <img src={logo} alt="Logo" style={{ height: '50px', borderRadius: '50%' }} />
         </Link>
 
         {/* Center Nav */}

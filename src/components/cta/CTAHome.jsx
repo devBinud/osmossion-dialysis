@@ -13,7 +13,7 @@ const CTAHome = () => {
           Compassionate Care, Advanced Treatment
         </h2>
         <p className={styles.subtitle}>
-          Your Health • Our Priority • Trusted for Life
+          Your Health • Our Priority
         </p>
         <button
           className={styles.ctaButton}
